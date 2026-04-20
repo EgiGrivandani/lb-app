@@ -4,6 +4,8 @@ x-app-defaults: &app-defaults
   build:
     context: .
     dockerfile: Dockerfile
+  env_file:
+    - .env
   volumes:
     - ./src:/var/www/html
     - ./php-fpm/www.conf:/usr/local/etc/php-fpm.d/www.conf:ro
